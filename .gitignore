@@ -1,0 +1,40 @@
+# Dependencies
+node_modules/
+
+# Production build
+dist/
+
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# macOS and editor files
+.DS_Store
+.AppleDouble
+.vscode/*
+!.vscode/extensions.json
+
+# Private keys and credentials
+*.pem
+*.key
+credentials
+credentials.json
+.aws/
+
+# Terraform state and local configuration
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+
+# Temporary files
+*.tmp
+*.bak
