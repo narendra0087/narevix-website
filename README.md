@@ -1,64 +1,83 @@
-# Narevix AI Technologies website
+# Narevix AI Technologies
 
-A responsive React + Vite static website using the supplied Narevix logo.
+**Reliable Infrastructure. Intelligent Automation.**
 
-## 1. Run locally
+Official website of Narevix AI Technologies — an independent technology services venture focused on multi-cloud infrastructure, Site Reliability Engineering, DevOps automation, AIOps and Generative AI solutions.
 
-Install Node.js (LTS), then from this folder:
+🌐 Website: https://narevix.in
+
+📧 Contact: support@narevix.in
+
+---
+
+## About Narevix
+
+Narevix AI Technologies helps organizations build, operate and improve reliable technology platforms through cloud engineering, infrastructure automation, site reliability practices and intelligent IT operations.
+
+Our focus areas include:
+
+- Multi-Cloud & Hybrid Infrastructure
+- Site Reliability Engineering (SRE)
+- DevOps & Platform Engineering
+- Cloud Infrastructure Automation
+- Observability & Reliability Engineering
+- AIOps & Intelligent IT Operations
+- Generative AI, RAG & SRE Assistants
+- Cloud Cost Optimization
+
+## Technology Focus
+
+Our engineering capabilities span:
+
+**Cloud Platforms**
+- Amazon Web Services (AWS)
+- Microsoft Azure
+- Google Cloud Platform (GCP)
+- Oracle Cloud Infrastructure (OCI)
+- Hybrid and On-Premises Infrastructure
+
+**DevOps & Automation**
+- Kubernetes
+- Terraform
+- Ansible
+- Git and CI/CD
+- Python and Shell Scripting
+
+**Observability & Reliability**
+- Prometheus
+- Grafana
+- OpenTelemetry
+- Splunk
+- Monitoring, alerting and incident management
+
+**AI-Driven Operations**
+- AIOps and alert intelligence
+- Retrieval-Augmented Generation (RAG)
+- AI-assisted incident investigation
+- Runbook and knowledge assistants
+- Intelligent operational automation
+
+## Website Technology
+
+The Narevix website is built using:
+
+- React
+- Vite
+- JavaScript
+- CSS
+- Responsive design
+
+## Run Locally
+
+### Prerequisites
+
+- Node.js (LTS recommended)
+- npm
+
+### Installation
+
+Clone the repository:
 
 ```bash
-npm install
-npm run dev
-```
-
-Open the local URL printed by Vite.
-
-## 2. Build for AWS S3
-
-```bash
-npm run build
-```
-
-Vite creates a `dist/` folder. Upload the **contents** of `dist/` to your S3 bucket (not the project source folder).
-
-The site is a static frontend. It does not require a server or database.
-
-## 3. Before publishing
-
-- The contact section is configured for `support@narevix.in`.
-- Set up email forwarding for `support@narevix.in` to your personal inbox before publishing the address.
-- Review the service wording and ensure it matches the services you are ready to offer.
-- Add your privacy policy and any legal/business details you want to publish.
-- The contact section currently has no backend form; the email link is intended to open the visitor's email application once configured.
-
-## 4. S3 website hosting
-
-For a simple static website:
-1. Create an S3 bucket for the website.
-2. Enable static website hosting and set `index.html` as the index document.
-3. Upload everything inside `dist/`.
-4. For a public production website, prefer CloudFront with Origin Access Control and HTTPS rather than exposing the S3 bucket publicly.
-5. Configure your domain and DNS after CloudFront is working.
-
-S3 website endpoints do not provide HTTPS by themselves. For a production custom domain with HTTPS, use CloudFront and an ACM certificate in `us-east-1`.
-
-## Project structure
-
-```text
-narevix-website/
-├── public/
-│   └── narevix-logo.webp
-├── src/
-│   ├── main.jsx
-│   └── styles.css
-├── index.html
-├── package.json
-└── README.md
-```
-
-
-## Business email forwarding (free option)
-
-Cloudflare Email Routing can forward incoming messages for `support@narevix.in` to an existing personal inbox at no charge. It requires using Cloudflare DNS for the domain and verifying the destination inbox. This provides inbound forwarding; it is not a complete hosted mailbox and does not automatically let you send replies as `support@narevix.in`. See the Cloudflare Email Routing documentation:
-https://developers.cloudflare.com/email-service/get-started/route-emails/
-
+git clone https://github.com/narendra0087/narevix-website.git
+cd narevix-website
